@@ -1,0 +1,5 @@
+{
+    "token": "TOKEN_BURAYA_YAZ",
+    "anti_link": true,
+    "link_whitelist_roles": ["Admin"]
+}
